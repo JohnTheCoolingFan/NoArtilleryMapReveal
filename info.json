@@ -6,6 +6,6 @@
 "contact": "https://discord.gg/KPnETvMDYk",
 "homepage": "https://discord.gg/KPnETvMDYk",
 "dependencies": ["base >= 2.0.0"],
-"description": "Make artillery projectiles to not reveal map.",
+"description": "Makes artillery projectiles not reveal the map",
 "factorio_version": "2.0"
 }
